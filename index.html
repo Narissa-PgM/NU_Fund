@@ -1327,6 +1327,8 @@ $('#foot').innerHTML='Work sample by Narissara Khomkhai for Northeastern Univers
 renderNF();renderGift();surge();dd();renderDQ();renderRec();renderPBC();renderBK();renderFund();renderRC();renderYear();renderPort();renderPL();renderFC();renderTpl();
 selfCheck();
 window.__ws={get VM(){return VM},dd,bScore,renderPL,leadPop,RACI,PORT,monteCarlo,MC,renderFC,lcData,volModel,renderYear,go,openPop,selfCheck,dd,surge,renderRec,report,AUDS,renderRC,openIndex,buildIndex,answer,cbAsk,cbOpen,SCN};
+/* Deep links: #a1 to #a6 or #exec open a view, any other #id opens the view that holds it, #index opens the Full index */
+(function(){function fromHash(){let h='';try{h=decodeURIComponent(location.hash.slice(1));}catch(e){return;}if(!h)return;if(/^(exec|a[1-6])$/.test(h)){go(h);return;}if(h==='index'){openIndex();return;}const el=document.getElementById(h);const sec=el&&el.closest('section.view');if(sec)go(sec.id.slice(2)+'#'+h);}fromHash();window.addEventListener('hashchange',fromHash);})();
 </script>
 </body>
 </html>
